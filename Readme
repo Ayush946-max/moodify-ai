@@ -1,0 +1,16 @@
+# 🎧 Moodify AI
+
+An AI-powered music recommendation system that detects user emotions using facial expressions and suggests songs accordingly in real-time.
+
+## 🚀 Features
+- Real-time face detection via webcam
+- Emotion recognition (happy, sad, angry, etc.)
+- Mood-based song recommendations
+- Interactive music player
+- Smooth UI with Tailwind CSS
+
+## 🛠️ Tech Stack
+- React.js
+- Tailwind CSS
+- face-api.js
+- Node.js & Express
